@@ -1,4 +1,4 @@
-<img src="assets/logo.svg" height="100"/>
+[Perception](https://github.com/StanfordCS194/spr26-Team-14/blob/main/assets/logo.svg)
 
 🎵 **Theme Music:** [Inception Soundtrack — Hans Zimmer, "Time"](https://www.youtube.com/watch?v=RxabLA7UQ9k)
 
