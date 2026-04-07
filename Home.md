@@ -9,7 +9,7 @@ We're so excited to have you check out our repo! Check out [Developer Environmen
 As people increasingly move to AI chatbots, companies need ways to track and improve how their products and services are mentioned and discussed by these tools. We're building **Perception**, a platform that gives companies visibility into AI-generated brand mentions and actionable insights to improve how they appear in AI responses.
 
 ## Our Team
-| ![alt](https://github.com/StanfordCS194/spr26-Team-14/blob/main/assets/arun.jpeg) | [alt](https://github.com/StanfordCS194/spr26-Team-14/blob/main/assets/welton.png) | ![alt](https://github.com/StanfordCS194/spr26-Team-14/blob/main/assets/charlotte.jpeg) | ![alt](https://github.com/StanfordCS194/spr26-Team-14/blob/main/assets/krish.png) | [alt](https://github.com/StanfordCS194/spr26-Team-14/blob/main/assets/connor.png) |
+| ![alt](https://github.com/StanfordCS194/spr26-Team-14/blob/main/assets/arun.jpeg) | ![alt](https://github.com/StanfordCS194/spr26-Team-14/blob/main/assets/welton.png) | ![alt](https://github.com/StanfordCS194/spr26-Team-14/blob/main/assets/charlotte.jpeg) | ![alt](https://github.com/StanfordCS194/spr26-Team-14/blob/main/assets/krish.png) | ![alt](https://github.com/StanfordCS194/spr26-Team-14/blob/main/assets/connor.png) |
 |:--:|:--:|:--:|:--:|:--:|
 | Arun Moorthy | Welton Wang | Charlotte Yan | Krish Maniar | Connor Fogarty |
 | amoorth2@stanford.edu | welton@stanford.edu | ckyy@stanford.edu | kmaniar@stanford.edu | cfogarty@stanford.edu |
