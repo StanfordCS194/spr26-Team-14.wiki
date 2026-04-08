@@ -17,7 +17,7 @@ As people increasingly move to AI chatbots, companies need ways to track and imp
 ## Team Member Matrix
 Member | Areas of Expertise | Personal Traits | Gaps/Weaknesses
 --- | --- | --- | --- 
-Arun Moorthy | Software development, customer feedback, scaling applications | Nice, kind, confident | Sometimes can be too agreeable 
+Arun Moorthy | Software development, scaling applications | Nice, confident | Sometimes can be too agreeable 
 Welton Wang | Python, design, infrastructure, products | Problem solver | Math, writing 
 Charlotte Yan | Designing benchmarks, computer use agents, ethics | Detail oriented | Physics
 Krish Maniar | Backend, databases | Nice, chill | Too much of a perfectionist
