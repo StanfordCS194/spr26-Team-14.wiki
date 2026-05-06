@@ -7,7 +7,7 @@
 | **O2: Help brands detect inaccurate AI claims and understand how to improve their AI visibility.** | **Score: 0.3** |
 | **KR1: Allow users to create a brand fact sheet with verified company information.** | **Score: 0.8 - You can add basic information about your company and we do research on your company.** |
 | **KR2: Flag inaccurate AI claims such as wrong pricing, fabricated features, incorrect competitors, wrong executives, or outdated company facts.** | **Score: 0.0 — Not Started.** |
-| **KR3: Generate at least 3 actionable recommendations for improving a monitored brand’s AI representation.** | **Score: 0.0 — Not started.** |
+| **KR3: Generate at least 3 actionable recommendations for improving a monitored brand’s AI representation.** | **Score: 0.3 — We generate recommendations, but are looking to close the loop still.** |
 
 ## KPIs
 
