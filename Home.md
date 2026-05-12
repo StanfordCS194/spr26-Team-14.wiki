@@ -28,3 +28,6 @@ https://docs.google.com/document/d/1_7ihu_LTOc90rLPz_Z4Qi2hujh1mniR2B4RlztDDm_A/
 
 ## Customer Discovery Summary
 https://docs.google.com/document/d/1GFhe-F-v3OEt3mtEKhkJJu_Lvy_BzoAKbJGDgwmanq8/edit?usp=sharing
+
+## User Testing Plan
+https://docs.google.com/document/d/1nJyBwkMN8ch1CiVC2bMPHw1x2-OVG9CUHAtRjKS6ua4/edit?usp=sharing
